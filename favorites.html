@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Favoris - 🎵 Deezer Music Explorer</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="logo">🎵</span>
+                <h1>Deezer Music Explorer</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="favorites.html" class="active">❤️ Mes favoris</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h2>❤️ Mes Chansons Préférées</h2>
+            <p>Toutes vos musiques favorites au même endroit</p>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        <section class="results-section">
+            <div id="favoritesContainer" class="results-grid">
+                <!-- Les favoris seront insérés ici -->
+            </div>
+            <div id="noFavorites" class="no-results">
+                <p>Vous n'avez pas encore ajouté de favoris.</p>
+                <p><a href="index.html">Allez chercher vos chansons préférées →</a></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Audio Player Modal -->
+    <div id="audioModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="player-container">
+                <img id="playerImage" src="" alt="Album cover" class="player-image">
+                <div class="player-info">
+                    <h3 id="playerTitle">Titre</h3>
+                    <p id="playerArtist">Artiste</p>
+                    <audio id="audioPlayer" controls>
+                        Votre navigateur ne supporte pas l'audio HTML5.
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Deezer Music Explorer | Powered by Deezer API</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="src/utils.js"></script>
+    <script src="src/api.js"></script>
+    <script src="src/favorites.js"></script>
+</body>
+</html>

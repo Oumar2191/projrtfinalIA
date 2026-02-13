@@ -1,0 +1,39 @@
+{
+  "name": "deezer-music-explorer",
+  "version": "1.0.0",
+  "description": "Application web pour découvrir et explorer la musique via l'API Deezer",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "dev": "npx live-server --port=8000 --open=index.html"
+  },
+  "keywords": [
+    "deezer",
+    "music",
+    "web-app",
+    "api",
+    "javascript",
+    "responsive"
+  ],
+  "author": "GoMyCode Project",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/deezer-music-explorer"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  },
+  "notes": {
+    "requiresServer": false,
+    "dependencies": "None - Pure JavaScript with Deezer API",
+    "browsers": "Chrome, Firefox, Safari, Edge (modern versions)",
+    "features": [
+      "Search for music",
+      "Audio previews",
+      "Favorites management",
+      "Responsive design",
+      "localStorage support"
+    ]
+  }
+}
